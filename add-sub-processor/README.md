@@ -1,6 +1,6 @@
 # Simple ADD/SUB Processor (VHDL)
 
-A simplified MIPS-style processor that executes 32-bit R-type `add` and `sub` instructions: it reads two registers, computes the result in an n-bit adder/subtractor, and writes it back to a destination register. This was the first step toward the [single-cycle MIPS CPU](../mips-single-cycle-cpu).
+A simplified MIPS-style processor that executes 32-bit R-type `add` and `sub` instructions: it reads two registers, computes the result in an n-bit adder/subtractor, and writes it back to a destination register.
 
 ## Instruction format
 
