@@ -6,6 +6,7 @@ Hardware and software projects by **Mohsen Kanj**, a Computer Engineering studen
 
 | Project | What it is | Tools |
 |---|---|---|
+| [**1-to-8 Demultiplexer (CMOS)**](cmos-demultiplexer) | 48-transistor transmission-gate design from schematic to full custom layout; DRC/NCC clean, verified in IRSIM, LTspice and Keysight ADS, and compared with a dynamic CMOS version | Electric VLSI, LTspice, IRSIM, ADS |
 | [**4-Bit Signed Ripple-Carry Adder (CMOS)**](cmos-ripple-carry-adder) | Transistor-level 28T mirror-adder design from schematic to full custom layout; DRC/NCC clean, 1.59 ns post-layout worst-case delay | Electric VLSI, LTspice, IRSIM |
 | [**Embedded Systems & FPGA Labs**](embedded-systems-labs) | PIC32 GPIO, pulse trains, stepper motor control and timer interrupts; real-time comb filter on an Artix-7 FPGA checked against MATLAB | PIC32, MIPS assembly, C, Xilinx ISE, MATLAB |
 | [**32-Bit Single-Cycle MIPS CPU**](mips-single-cycle-cpu) | Full MIPS datapath and control in VHDL: ALU, register file, memories, branch logic | VHDL, Quartus Prime, ModelSim |
