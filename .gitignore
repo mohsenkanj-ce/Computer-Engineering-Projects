@@ -1,0 +1,12 @@
+db/
+incremental_db/
+output_files/
+simulation/
+work/
+*.bak
+*.wlf
+*.qws
+.vs/
+x64/
+Debug/
+Release/
