@@ -1,8 +1,6 @@
 # 1-to-8 Demultiplexer: Transmission-Gate CMOS Design
 
-A 1-to-8 demultiplexer designed at the transistor level in a 350 nm CMOS process (VDD = 3.3 V), taken from schematic through full custom layout, parasitic extraction and verification in three simulators (IRSIM, LTspice, Keysight ADS). The transmission-gate (TG) design was compared with a dynamic (domino) CMOS version of the same circuit.
-
-*Two-person project with Tahsin Abid. I designed, laid out and verified the transmission-gate version shown here; Tahsin did the dynamic CMOS version.*
+A 1-to-8 demultiplexer designed at the transistor level in a 350 nm CMOS process (VDD = 3.3 V), taken from schematic through full custom layout, parasitic extraction and verification in three simulators (IRSIM, LTspice, Keysight ADS). The transmission-gate (TG) design is compared with a dynamic (domino) CMOS implementation of the same circuit.
 
 ## Design
 
